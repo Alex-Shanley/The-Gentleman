@@ -120,6 +120,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
 const cartItemsContainer = document.querySelector(".my-cart");
 
+// Only the cart page has a bag to fill.
+if (cartItemsContainer) {
 const cartItems = JSON.parse(localStorage.getItem("cart")) || [];
 
 cartItemsContainer.innerHTML = "";
@@ -162,6 +164,7 @@ cartItems.forEach(item => {
     
     cartItemsContainer.appendChild(itemElement);
 });
+}
 
 
 document.addEventListener("DOMContentLoaded", function() {
@@ -169,6 +172,8 @@ document.addEventListener("DOMContentLoaded", function() {
     const subtotalElement = document.querySelector(".subtotal span");
     const totalElement = document.querySelector(".total span");
     const shippingOptions = document.querySelectorAll(".shipping-option input");
+
+    if (!cartItemsContainer || !subtotalElement || !totalElement) return;
 
     function updateOrderSummary() {
         let cartItems = JSON.parse(localStorage.getItem("cart")) || [];

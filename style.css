@@ -139,7 +139,7 @@ nav .sidebar {
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    background-image: url('Images/Hero image.png'); 
+    background-image: url('Images/Hero image.webp'); 
     background-size: cover; 
     background-position: center top;  
     background-repeat: no-repeat;
@@ -487,7 +487,7 @@ nav .sidebar {
 /*whats new  end*/
 
 .seasons{
-  background: url(Images/Summer\ collection.png);
+  background: url("Images/Summer collection.webp");
   width: 94%;
   height: 80vh;
   background-size: cover; 
